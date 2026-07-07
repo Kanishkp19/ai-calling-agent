@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 740" width="100%" height="740px">
+  <defs>
+    <!-- Drop Shadows -->
+    <filter id="card-shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06" />
+    </filter>
+    
+    <!-- Gradients -->
+    <linearGradient id="g-blue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+    <linearGradient id="g-purple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+    <linearGradient id="g-green" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="g-orange" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+    <linearGradient id="g-slate" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+
+    <!-- Markers -->
+    <marker id="arr" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#64748b" />
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#059669" />
+    </marker>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#f8fafc" rx="12" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Grid Pattern -->
+  <g opacity="0.03">
+    <path d="M 0 40 L 920 40 M 0 80 L 920 80 M 0 120 L 920 120 M 0 160 L 920 160 M 0 200 L 920 200 M 0 240 L 920 240 M 0 280 L 920 280 M 0 320 L 920 320 M 0 360 L 920 360 M 0 400 L 920 400 M 0 440 L 920 440 M 0 480 L 920 480 M 0 520 L 920 520 M 0 560 L 920 560 M 0 600 L 920 600 M 0 640 L 920 640 M 0 680 L 920 680" stroke="#000" stroke-width="1"/>
+    <path d="M 40 0 L 40 740 M 80 0 L 80 740 M 120 0 L 120 740 M 160 0 L 160 740 M 200 0 L 200 740 M 240 0 L 240 740 M 280 0 L 280 740 M 320 0 L 320 740 M 360 0 L 360 740 M 400 0 L 400 740 M 440 0 L 440 740 M 480 0 L 480 740 M 520 0 L 520 740 M 560 0 L 560 740 M 600 0 L 600 740 M 640 0 L 640 740 M 680 0 L 680 740 M 720 0 L 720 740 M 760 0 L 760 740 M 800 0 L 800 740 M 840 0 L 840 740 M 880 0 L 880 740" stroke="#000" stroke-width="1"/>
+  </g>
+
+  <!-- ================= TIER 1: CLIENT & TELEPHONY INGRESS ================= -->
+  <rect x="40" y="80" width="840" height="110" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+  <text x="55" y="98" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#64748b">TIER 1: USER AGENTS &amp; TELEPHONY CARRIERS</text>
+
+  <!-- Next.js Dashboard -->
+  <g transform="translate(60, 110)" filter="url(#card-shadow)">
+    <rect width="360" height="65" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <path d="M 0 0 h 360 v 6 H 0 z" fill="url(#g-blue)" rx="6" clip-path="inset(0 0 59 0)"/>
+    <text x="12" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1e293b">Next.js Client (React Dashboard)</text>
+    <text x="12" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#475569">Campaign creation, Lead exploration, Persona definition</text>
+    <text x="12" y="50" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#2563eb">Supabase Auth SDK Client</text>
+  </g>
+
+  <!-- Telephony Carrier -->
+  <g transform="translate(500, 110)" filter="url(#card-shadow)">
+    <rect width="360" height="65" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <path d="M 0 0 h 360 v 6 H 0 z" fill="url(#g-orange)" rx="6" clip-path="inset(0 0 59 0)"/>
+    <text x="12" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1e293b">Telephony Network (Twilio / Exotel / Plivo)</text>
+    <text x="12" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#475569">Connects outbound PSTN calls to prospects' phones</text>
+    <text x="12" y="50" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#ea580c">Pipes base64 8kHz mulaw audio stream</text>
+  </g>
+
+  <!-- ================= TIER 2: APPLICATION RUNTIME (FASTAPI) ================= -->
+  <rect x="40" y="210" width="840" height="110" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+  <text x="55" y="228" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#64748b">TIER 2: CORE WEB SERVICES (FASTAPI)</text>
+
+  <!-- REST Routing -->
+  <g transform="translate(60, 240)" filter="url(#card-shadow)">
+    <rect width="360" height="65" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <path d="M 0 0 h 360 v 6 H 0 z" fill="url(#g-slate)" rx="6" clip-path="inset(0 0 59 0)"/>
+    <text x="12" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1e293b">REST API Gateway (APIRouter)</text>
+    <text x="12" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#475569">CRUD routes for Leads, Campaigns, Settings, and Meetings</text>
+    <text x="12" y="50" font-family="system-ui, -apple-system, sans-serif" font-size="9" fill="#64748b">Uvicorn Server | port 8000</text>
+  </g>
+
+  <!-- Webhook & Websocket -->
+  <g transform="translate(500, 240)" filter="url(#card-shadow)">
+    <rect width="360" height="65" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <path d="M 0 0 h 360 v 6 H 0 z" fill="url(#g-blue)" rx="6" clip-path="inset(0 0 59 0)"/>
+    <text x="12" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1e293b">Call Webhooks &amp; WebSocket Server</text>
+    <text x="12" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#475569">Handles '/call-answer' webhook and upgrades stream</text>
+    <text x="12" y="50" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#2563eb">wss://backend/webhooks/ws/call/{call_id}</text>
+  </g>
+
+  <!-- ================= TIER 3: MESSAGE BROKER & ASYNC QUEUE ================= -->
+  <rect x="40" y="340" width="840" height="150" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+  <text x="55" y="358" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#64748b">TIER 3: REDIS MESSAGE BROKER &amp; CELERY WORKERS</text>
+
+  <!-- Redis -->
+  <g transform="translate(60, 370)" filter="url(#card-shadow)">
+    <rect width="140" height="100" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <path d="M 0 0 h 140 v 6 H 0 z" fill="url(#g-orange)" rx="6" clip-path="inset(0 0 94 0)"/>
+    <text x="12" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1e293b">Redis Broker</text>
+    <text x="12" y="42" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#475569">In-memory cache</text>
+    <text x="12" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#475569">&amp; broker queue</text>
+    <text x="12" y="80" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#ea580c">Port 6379</text>
+  </g>
+
+  <!-- Celery Beat -->
+  <g transform="translate(220, 370)" filter="url(#card-shadow)">
+    <rect width="140" height="100" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <path d="M 0 0 h 140 v 6 H 0 z" fill="url(#g-slate)" rx="6" clip-path="inset(0 0 94 0)"/>
+    <text x="12" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1e293b">Celery Beat</text>
+    <text x="12" y="42" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#475569">Campaign</text>
+    <text x="12" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#475569">Scheduler daemon</text>
+    <text x="12" y="80" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#475569">Runs every 60s</text>
+  </g>
+
+  <!-- Celery Workers -->
+  <g transform="translate(380, 370)" filter="url(#card-shadow)">
+    <rect width="480" height="100" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <path d="M 0 0 h 480 v 6 H 0 z" fill="url(#g-green)" rx="6" clip-path="inset(0 0 94 0)"/>
+    <text x="12" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1e293b">Celery Worker Pool</text>
+    
+    <rect x="12" y="38" width="145" height="50" rx="4" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="20" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" fill="#0f172a">1. Scraper Worker</text>
+    <text x="20" y="65" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#475569">Playwright Chromium</text>
+    <text x="20" y="75" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#475569">extracts local business leads</text>
+
+    <rect x="167" y="38" width="145" height="50" rx="4" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="175" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" fill="#0f172a">2. SEO Analyzer</text>
+    <text x="175" y="65" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#475569">Audits technical specs</text>
+    <text x="175" y="75" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#475569">HTTPS, Viewport, Load Time</text>
+
+    <rect x="322" y="38" width="145" height="50" rx="4" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="330" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" fill="#0f172a">3. Outbound Dialer</text>
+    <text x="330" y="65" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#475569">Initiates PSTN calls</text>
+    <text x="330" y="75" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#475569">via Telephony API</text>
+  </g>
+
+  <!-- ================= TIER 4: STORAGE & EXTERNAL SERVICES ================= -->
+  <rect x="40" y="510" width="840" height="180" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+  <text x="55" y="528" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="800" fill="#64748b">TIER 4: STORAGE, CRM &amp; EXTERNAL AI ENGINES</text>
+
+  <!-- Database -->
+  <g transform="translate(60, 540)" filter="url(#card-shadow)">
+    <rect width="250" height="135" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <path d="M 0 0 h 250 v 6 H 0 z" fill="url(#g-green)" rx="6" clip-path="inset(0 0 129 0)"/>
+    <text x="12" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1e293b">PostgreSQL DB (Supabase)</text>
+    <text x="12" y="42" font-family="system-ui, -apple-system, sans-serif" font-size="9" fill="#475569">SQLAlchemy Async ORM Engine</text>
+    <text x="12" y="58" font-family="system-ui, -apple-system, sans-serif" font-size="9" fill="#64748b">- Tenants, Users, Personas tables</text>
+    <text x="12" y="72" font-family="system-ui, -apple-system, sans-serif" font-size="9" fill="#64748b">- Campaigns, Leads tables</text>
+    <text x="12" y="86" font-family="system-ui, -apple-system, sans-serif" font-size="9" fill="#64748b">- Calls, CallTurns, Meetings tables</text>
+    <text x="12" y="110" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#047857">Shared connections pool / safe tasks engine</text>
+  </g>
+
+  <!-- Cognitive APIs -->
+  <g transform="translate(330, 540)" filter="url(#card-shadow)">
+    <rect width="330" height="135" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <path d="M 0 0 h 330 v 6 H 0 z" fill="url(#g-purple)" rx="6" clip-path="inset(0 0 129 0)"/>
+    <text x="12" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1e293b">AI &amp; Cognitive Cloud APIs</text>
+    
+    <rect x="12" y="38" width="95" height="80" rx="4" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="20" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" fill="#0f172a">Deepgram</text>
+    <text x="20" y="65" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#475569">Nova-2 STT</text>
+    <text x="20" y="78" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#475569">Real-time WS</text>
+    <text x="20" y="90" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#475569">transcribing</text>
+
+    <rect x="117" y="38" width="95" height="80" rx="4" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="125" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" fill="#0f172a">Gemini Flash</text>
+    <text x="125" y="65" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#475569">2.5 LLM</text>
+    <text x="125" y="78" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#475569">Streaming prompt</text>
+    <text x="125" y="90" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#475569">generation</text>
+
+    <rect x="222" y="38" width="95" height="80" rx="4" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="230" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="700" fill="#0f172a">TTS Models</text>
+    <text x="230" y="65" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#475569">Aoede voice</text>
+    <text x="230" y="78" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#475569">ElevenLabs / gTTS</text>
+    <text x="230" y="90" font-family="system-ui, -apple-system, sans-serif" font-size="8" fill="#475569">audio output</text>
+  </g>
+
+  <!-- External integrations -->
+  <g transform="translate(680, 540)" filter="url(#card-shadow)">
+    <rect width="180" height="135" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <path d="M 0 0 h 180 v 6 H 0 z" fill="url(#g-slate)" rx="6" clip-path="inset(0 0 129 0)"/>
+    <text x="12" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#1e293b">CRMs &amp; Notifications</text>
+    <text x="12" y="42" font-family="system-ui, -apple-system, sans-serif" font-size="9" fill="#475569">- HubSpot Contact Sync</text>
+    <text x="12" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="9" fill="#475569">- Slack Webhook Alerts</text>
+    <text x="12" y="70" font-family="system-ui, -apple-system, sans-serif" font-size="9" fill="#475569">- Cal.com Calendar bookings</text>
+    <text x="12" y="94" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#334155">Syncs 'hot/warm' leads</text>
+  </g>
+
+
+  <!-- ================= TIER-TO-TIER INTEGRATIONS (FLOWLINES) ================= -->
+  
+  <!-- Next.js Client requests to FastAPI REST -->
+  <path d="M 240 175 L 240 240" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+  
+  <!-- Telephony Answers hits FastAPI Webhooks -->
+  <path d="M 680 175 L 680 240" fill="none" stroke="#ea580c" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- FastAPI Websocket connects to Telephony Media stream -->
+  <path d="M 700 240 L 700 175" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+
+  <!-- API Routers push celery tasks to Redis -->
+  <path d="M 130 305 L 130 370" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Redis feeds tasks to Celery Worker -->
+  <path d="M 200 420 L 380 420" fill="none" stroke="#ea580c" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Celery Beat scheduler enqueues jobs in Redis -->
+  <path d="M 220 420 L 200 420" fill="none" stroke="#475569" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Scraper Worker queries / updates Leads database -->
+  <path d="M 452 470 L 185 470 L 185 540" fill="none" stroke="#059669" stroke-width="1.5" marker-end="url(#arr-green)"/>
+
+  <!-- CallAgent Websocket queries LLM / STT / TTS -->
+  <path d="M 600 305 L 600 540" fill="none" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+
+  <!-- CallAgent updates DB and syncs CRM -->
+  <path d="M 500 305 L 500 330 L 300 330 L 300 540" fill="none" stroke="#059669" stroke-width="1.5" marker-end="url(#arr-green)"/>
+  
+  <!-- CallAgent CRM/Slack Sync -->
+  <path d="M 540 305 L 540 320 L 770 320 L 770 540" fill="none" stroke="#059669" stroke-width="1.5" marker-end="url(#arr-green)"/>
+
+</svg>
